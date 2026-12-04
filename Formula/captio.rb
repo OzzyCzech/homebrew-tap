@@ -11,23 +11,23 @@ class Captio < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/OzzyCzech/captio/releases/download/v0.1.1/captio-darwin-arm64.tar.gz"
-      sha256 "3b0ba93992815974f3b6ae39e12f58b1ea3b5a255e9eaa7db29921883bd08244"
+      url "https://github.com/OzzyCzech/captio/releases/download/v0.2.0/captio-darwin-arm64.tar.gz"
+      sha256 "df4b1de7dacafc43c7282f24045afa806ac02ffda7c1e9b6e72bbc743e2735f9"
     end
     on_intel do
-      url "https://github.com/OzzyCzech/captio/releases/download/v0.1.1/captio-darwin-x64.tar.gz"
-      sha256 "a42e8f7aeb5b7699cbe38e2498505d30d6103518b583afb8542598cac7b2803d"
+      url "https://github.com/OzzyCzech/captio/releases/download/v0.2.0/captio-darwin-x64.tar.gz"
+      sha256 "846560c7a55b7b68ee65d7fc343af2ac7236acc11009bd3722441e516d708748"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/OzzyCzech/captio/releases/download/v0.1.1/captio-linux-arm64.tar.gz"
-      sha256 "03766b92b1947d17bba173724c3dbf0c0a980c445e7ff856b0b68e35c7edf803"
+      url "https://github.com/OzzyCzech/captio/releases/download/v0.2.0/captio-linux-arm64.tar.gz"
+      sha256 "c42f7eb292a33efd136d5bdacad3d451338778c93412a1796e9af72e52e35747"
     end
     on_intel do
-      url "https://github.com/OzzyCzech/captio/releases/download/v0.1.1/captio-linux-x64.tar.gz"
-      sha256 "4d439e7839ee4704dfe5768c158ccf06847dc8e89a7ae160b5a69ffb3729a6e5"
+      url "https://github.com/OzzyCzech/captio/releases/download/v0.2.0/captio-linux-x64.tar.gz"
+      sha256 "8815b7482955dfd30bce537ca92dea0c78d6e0cae79c70108bdac43a45ee8f7e"
     end
   end
 
