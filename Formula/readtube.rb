@@ -11,23 +11,23 @@ class Readtube < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/OzzyCzech/readtube/releases/download/v0.3.1/readtube-darwin-arm64.tar.gz"
-      sha256 "56108c719304e99ba200d23c1f3c296bfe71faf4ef23b94e622daf8369515352"
+      url "https://github.com/OzzyCzech/readtube/releases/download/v0.3.2/readtube-darwin-arm64.tar.gz"
+      sha256 "57174e7690965d069450f68d1b1329063bbc84e3b5da0b47bebf7a951e2e48dd"
     end
     on_intel do
-      url "https://github.com/OzzyCzech/readtube/releases/download/v0.3.1/readtube-darwin-x64.tar.gz"
-      sha256 "ef623e630c3a88742ab5ccd917ff47cc7efa8885ea158b3cb6ef02a0483c6456"
+      url "https://github.com/OzzyCzech/readtube/releases/download/v0.3.2/readtube-darwin-x64.tar.gz"
+      sha256 "0fd068d1eec740cfcbbc4bd3ff7ad8a13bbd2b79adf854c2f55a84a3cba5ac2e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/OzzyCzech/readtube/releases/download/v0.3.1/readtube-linux-arm64.tar.gz"
-      sha256 "a9e9101b38d1d8c3b2c7627d32105321f4cd80529d9ea5b705cc5ce8efd2f3c0"
+      url "https://github.com/OzzyCzech/readtube/releases/download/v0.3.2/readtube-linux-arm64.tar.gz"
+      sha256 "a04ed013836fab754ff543fd0b94e0f01e3214e856257a1c00f012c2dec9cb79"
     end
     on_intel do
-      url "https://github.com/OzzyCzech/readtube/releases/download/v0.3.1/readtube-linux-x64.tar.gz"
-      sha256 "b4006c6268ed36062a0ddf30d094ca61c0fd3ade379fdc96c2d326413ea2b392"
+      url "https://github.com/OzzyCzech/readtube/releases/download/v0.3.2/readtube-linux-x64.tar.gz"
+      sha256 "526685612f0a3f4613a26748c8a8ab7139051c22a54cfc884b521241d5c8210d"
     end
   end
 
